@@ -16,5 +16,8 @@
 * **这里用了`@Autowired`和@`Qualifier("def")`组合，因为图中`<motan:referer id="def"` 是def，所以`@Qualifier("def")`引入def，**
 * **当然这里用`@Resource`最好，为什么最好，看图：（因为`@autowired`只能按类型匹配，不能按名称匹配，加入`@Qualifier`才能按名称匹配。而`@Resource`默认按名称匹配，不行就按类型匹配，所以`@Resource`更好）**
 ![@Autowired和@Resource区别](https://raw.githubusercontent.com/lbjfish/learn/master/lee20170816/images/Autowired%E5%92%8CResource.PNG)
-# 最后Client端输出： nide---说的就是卡了
-      Server端输出： aaaaaa---说的就是卡了
+
+***
+
+> # 最后Client端输出： nide---说的就是卡了
+> # Server端输出： aaaaaa---说的就是卡了
