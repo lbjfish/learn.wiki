@@ -1,5 +1,7 @@
 # 地址：
 ## http://blog.csdn.net/hj7jay/article/details/53198036
+
+# 自己写的代码解决方案：
 ![](https://github.com/lbjfish/learn/blob/master/lee20170824/images/ajaxyibu.PNG)
 `var dd = ['one','two','three','four','five','six','seven','eight'];` <br/>
 	`var getAjax = function(URL){`              <br/>
